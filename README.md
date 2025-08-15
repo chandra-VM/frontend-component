@@ -97,3 +97,4 @@ frontend-components-starter/
 - If Tailwind styles don’t appear in Storybook, ensure `import '../src/index.css'` exists in `.storybook/preview.ts`.
 
 Happy building!
+# frontend-components-starter
